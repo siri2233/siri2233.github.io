@@ -1381,7 +1381,7 @@ pre code {
     vertical-align: middle;
   }
   .links-of-author a::before {
-    background: #41b02d;
+    background: #ffc7ff;
     display: inline-block;
     margin-right: 3px;
     transform: translateY(-2px);
@@ -2870,7 +2870,6 @@ header.header {
     color: var(--text-color);
     margin-top: 12px;
     max-height: calc(100vh - 24px);
-    visibility: hidden;
   }
   .site-state-item {
     padding: 0 10px;
@@ -3012,4 +3011,35 @@ header.header {
   .comments {
     padding: 10px 12px;
   }
+}
+.section-directory {
+  border-top: 1px solid #eee;
+  margin-top: 1.2em;
+  padding-top: 1em;
+  text-align: left;
+}
+.section-directory-title {
+  font-weight: 600;
+  margin-bottom: 0.5em;
+}
+.section-directory-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.section-directory-item {
+  line-height: 1.7;
+  margin: 0.35em 0;
+}
+.section-directory-item a {
+  display: block;
+  overflow-wrap: anywhere;
+}
+.section-directory-item.is-current a {
+  color: #fc6423;
+  font-weight: 600;
+}
+.section-directory-empty {
+  color: #999;
+  margin: 0;
 }
