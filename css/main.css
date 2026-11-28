@@ -1381,7 +1381,7 @@ pre code {
     vertical-align: middle;
   }
   .links-of-author a::before {
-    background: #c8ff6a;
+    background: #06db1a;
     display: inline-block;
     margin-right: 3px;
     transform: translateY(-2px);
@@ -3011,44 +3011,6 @@ header.header {
   .comments {
     padding: 10px 12px;
   }
-}
-.menu .section-menu-toggle {
-  align-items: center;
-  cursor: pointer;
-  display: flex;
-  font-size: 13px;
-  line-height: inherit;
-  list-style: none;
-  padding: 5px 20px;
-  text-align: left;
-}
-.menu .section-menu-toggle::-webkit-details-marker {
-  display: none;
-}
-.menu .section-menu-toggle:hover,
-.menu .section-menu-toggle:focus-visible {
-  background: var(--menu-item-bg-color);
-}
-.menu .section-menu-toggle::after {
-  border-bottom: 1px solid currentColor;
-  border-right: 1px solid currentColor;
-  content: '';
-  height: 6px;
-  margin-left: auto;
-  margin-right: 3px;
-  transform: rotate(-45deg);
-  width: 6px;
-}
-.menu .section-menu-disclosure[open] > .section-menu-toggle::after {
-  transform: rotate(45deg);
-}
-.menu .section-menu-disclosure:not([open]) > .section-menu-posts {
-  display: none;
-}
-.menu .section-menu-empty {
-  color: #999;
-  font-size: 12px;
-  padding: 5px 12px;
 }
 .menu .section-menu-posts {
   border-left: 1px solid var(--body-bg-color);
