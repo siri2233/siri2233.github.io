@@ -1381,7 +1381,7 @@ pre code {
     vertical-align: middle;
   }
   .links-of-author a::before {
-    background: #06db1a;
+    background: #8e1c9c;
     display: inline-block;
     margin-right: 3px;
     transform: translateY(-2px);
@@ -3011,24 +3011,4 @@ header.header {
   .comments {
     padding: 10px 12px;
   }
-}
-.menu .section-menu-posts {
-  border-left: 1px solid var(--body-bg-color);
-  list-style: none;
-  margin: 0 16px 5px 31px;
-  padding: 0;
-  text-align: left;
-}
-.menu .section-menu-posts .section-menu-post {
-  display: block;
-  margin: 0;
-}
-.menu .section-menu-posts .section-menu-post a {
-  border: 0;
-  display: block;
-  font-size: 0.85em;
-  line-height: 1.6;
-  overflow-wrap: anywhere;
-  padding: 5px 12px;
-  white-space: normal;
 }
