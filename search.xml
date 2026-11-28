@@ -1,35 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <search>
   <entry>
-    <title>Publishing Guide</title>
-    <url>/2026/11/29/publishing-guide/</url>
-    <content><![CDATA[<h2 id="进入博客目录"><a href="#进入博客目录" class="headerlink" title="进入博客目录"></a>进入博客目录</h2><p>以下命令在 Windows <strong>命令提示符（CMD）</strong> 中运行：</p>
-<figure class="highlight bat"><table><tr><td class="code"><pre><span class="line"><span class="built_in">cd</span> D:\blog\myblog</span><br></pre></td></tr></table></figure>
+    <title>Hello World</title>
+    <url>/2026/11/28/hello-world/</url>
+    <content><![CDATA[<p>Welcome to <a href="https://hexo.io/">Hexo</a>! This is your very first post. Check <a href="https://hexo.io/docs/">documentation</a> for more info. If you get any problems when using Hexo, you can find the answer in <a href="https://hexo.io/docs/troubleshooting.html">troubleshooting</a> or you can ask me on <a href="https://github.com/hexojs/hexo/issues">GitHub</a>.</p>
+<h2 id="Create-a-new-post"><a href="#Create-a-new-post" class="headerlink" title="Create a new post"></a>Create a new post</h2><figure class="highlight bat"><table><tr><td class="code"><pre><span class="line">hexo new &quot;My New Post&quot;</span><br></pre></td></tr></table></figure>
 
-<p>后面的命令都在这个目录下执行。</p>
-<h2 id="新建文章"><a href="#新建文章" class="headerlink" title="新建文章"></a>新建文章</h2><figure class="highlight bat"><table><tr><td class="code"><pre><span class="line">npx hexo new post &quot;xxx&quot;</span><br></pre></td></tr></table></figure>
+<p>More info: <a href="https://hexo.io/docs/writing.html">Writing</a></p>
+<h2 id="Run-server"><a href="#Run-server" class="headerlink" title="Run server"></a>Run server</h2><figure class="highlight bat"><table><tr><td class="code"><pre><span class="line">hexo server</span><br></pre></td></tr></table></figure>
 
-<p>Hexo 会在 <code>source\_posts</code> 目录下生成一个 Markdown 文件。用自己习惯的编辑器打开它，修改开头的信息并写正文。例如：</p>
-<figure class="highlight markdown"><table><tr><td class="code"><pre><span class="line">---</span><br><span class="line">title: xxx</span><br><span class="line">date: 2026-11-29</span><br><span class="line"><span class="section">categories: 本科</span></span><br><span class="line"><span class="section">---</span></span><br><span class="line"></span><br><span class="line">这里写正文。</span><br><span class="line"></span><br><span class="line"><span class="section">## 第一部分</span></span><br><span class="line"></span><br><span class="line">这里写第一部分的内容。</span><br></pre></td></tr></table></figure>
+<p>More info: <a href="https://hexo.io/docs/server.html">Server</a></p>
+<h2 id="Generate-static-files"><a href="#Generate-static-files" class="headerlink" title="Generate static files"></a>Generate static files</h2><figure class="highlight bat"><table><tr><td class="code"><pre><span class="line">hexo generate</span><br></pre></td></tr></table></figure>
 
-<p><code>categories</code> 要写成 <code>本科</code>、<code>考研</code> 或 <code>食谱</code>，文章标题才会自动出现在对应栏目的侧栏笔记目录中。其他内容也可以用别的分类；分类名要与栏目名称完全一致。</p>
-<blockquote>
-<p>也可以直接在 <code>source\_posts</code> 中新建 <code>.md</code> 文件，但要保留开头两行 <code>---</code> 之间的文章信息。</p>
-</blockquote>
-<h2 id="本地预览"><a href="#本地预览" class="headerlink" title="本地预览"></a>本地预览</h2><p>写完后运行：</p>
-<figure class="highlight bat"><table><tr><td class="code"><pre><span class="line">npx hexo server</span><br></pre></td></tr></table></figure>
+<p>More info: <a href="https://hexo.io/docs/generating.html">Generating</a></p>
+<h2 id="Deploy-to-remote-sites"><a href="#Deploy-to-remote-sites" class="headerlink" title="Deploy to remote sites"></a>Deploy to remote sites</h2><figure class="highlight bat"><table><tr><td class="code"><pre><span class="line">hexo deploy</span><br></pre></td></tr></table></figure>
 
-<p>在浏览器打开 <a href="http://localhost:4000/">http://localhost:4000/</a>，检查排版、链接、图片和分类目录。预览结束后，回到 CMD 按 <code>Ctrl+C</code> 停止服务器。</p>
-<h2 id="发布到-GitHub-Pages"><a href="#发布到-GitHub-Pages" class="headerlink" title="发布到 GitHub Pages"></a>发布到 GitHub Pages</h2><p>依次运行：</p>
-<figure class="highlight bat"><table><tr><td class="code"><pre><span class="line">npx hexo clean</span><br><span class="line">npx hexo generate</span><br><span class="line">npx hexo deploy</span><br></pre></td></tr></table></figure>
-
-<ul>
-<li><code>clean</code>：清理上次生成的缓存和网页文件。</li>
-<li><code>generate</code>：根据文章和主题重新生成网站。</li>
-<li><code>deploy</code>：把生成的网站推送到 GitHub Pages 仓库。</li>
-</ul>
-<p>看到 <code>Deploy done: git</code> 后，打开 <a href="https://siri2233.github.io/">https://siri2233.github.io/</a> 查看。</p>
-<h2 id="修改已经发布的文章"><a href="#修改已经发布的文章" class="headerlink" title="修改已经发布的文章"></a>修改已经发布的文章</h2><p>找到 <code>D:\blog\myblog\source\_posts</code> 中对应的原始 <code>.md</code> 文件，修改并保存。然后再次运行第 3 步预览、第 4 步发布。<strong>不要直接修改 <code>public</code> 目录</strong>：它是 Hexo 自动生成的，下次构建会被覆盖。</p>
+<p>More info: <a href="https://hexo.io/docs/one-command-deployment.html">Deployment</a></p>
 ]]></content>
   </entry>
   <entry>
@@ -60,21 +46,35 @@
       </categories>
   </entry>
   <entry>
-    <title>Hello World</title>
-    <url>/2026/11/28/hello-world/</url>
-    <content><![CDATA[<p>Welcome to <a href="https://hexo.io/">Hexo</a>! This is your very first post. Check <a href="https://hexo.io/docs/">documentation</a> for more info. If you get any problems when using Hexo, you can find the answer in <a href="https://hexo.io/docs/troubleshooting.html">troubleshooting</a> or you can ask me on <a href="https://github.com/hexojs/hexo/issues">GitHub</a>.</p>
-<h2 id="Create-a-new-post"><a href="#Create-a-new-post" class="headerlink" title="Create a new post"></a>Create a new post</h2><figure class="highlight bat"><table><tr><td class="code"><pre><span class="line">hexo new &quot;My New Post&quot;</span><br></pre></td></tr></table></figure>
+    <title>Publishing Guide</title>
+    <url>/2026/11/29/publishing-guide/</url>
+    <content><![CDATA[<h2 id="进入博客目录"><a href="#进入博客目录" class="headerlink" title="进入博客目录"></a>进入博客目录</h2><p>以下命令在 Windows <strong>命令提示符（CMD）</strong> 中运行：</p>
+<figure class="highlight bat"><table><tr><td class="code"><pre><span class="line"><span class="built_in">cd</span> D:\blog\myblog</span><br></pre></td></tr></table></figure>
 
-<p>More info: <a href="https://hexo.io/docs/writing.html">Writing</a></p>
-<h2 id="Run-server"><a href="#Run-server" class="headerlink" title="Run server"></a>Run server</h2><figure class="highlight bat"><table><tr><td class="code"><pre><span class="line">hexo server</span><br></pre></td></tr></table></figure>
+<p>后面的命令都在这个目录下执行。</p>
+<h2 id="新建文章"><a href="#新建文章" class="headerlink" title="新建文章"></a>新建文章</h2><figure class="highlight bat"><table><tr><td class="code"><pre><span class="line">npx hexo new post &quot;xxx&quot;</span><br></pre></td></tr></table></figure>
 
-<p>More info: <a href="https://hexo.io/docs/server.html">Server</a></p>
-<h2 id="Generate-static-files"><a href="#Generate-static-files" class="headerlink" title="Generate static files"></a>Generate static files</h2><figure class="highlight bat"><table><tr><td class="code"><pre><span class="line">hexo generate</span><br></pre></td></tr></table></figure>
+<p>Hexo 会在 <code>source\_posts</code> 目录下生成一个 Markdown 文件。用自己习惯的编辑器打开它，修改开头的信息并写正文。例如：</p>
+<figure class="highlight markdown"><table><tr><td class="code"><pre><span class="line">---</span><br><span class="line">title: xxx</span><br><span class="line">date: 2026-11-29</span><br><span class="line"><span class="section">categories: 本科</span></span><br><span class="line"><span class="section">---</span></span><br><span class="line"></span><br><span class="line">这里写正文。</span><br><span class="line"></span><br><span class="line"><span class="section">## 第一部分</span></span><br><span class="line"></span><br><span class="line">这里写第一部分的内容。</span><br></pre></td></tr></table></figure>
 
-<p>More info: <a href="https://hexo.io/docs/generating.html">Generating</a></p>
-<h2 id="Deploy-to-remote-sites"><a href="#Deploy-to-remote-sites" class="headerlink" title="Deploy to remote sites"></a>Deploy to remote sites</h2><figure class="highlight bat"><table><tr><td class="code"><pre><span class="line">hexo deploy</span><br></pre></td></tr></table></figure>
+<p><code>categories</code> 要写成 <code>本科</code>、<code>考研</code> 或 <code>食谱</code>，文章标题才会自动出现在对应栏目的侧栏笔记目录中。其他内容也可以用别的分类；分类名要与栏目名称完全一致。</p>
+<blockquote>
+<p>也可以直接在 <code>source\_posts</code> 中新建 <code>.md</code> 文件，但要保留开头两行 <code>---</code> 之间的文章信息。</p>
+</blockquote>
+<h2 id="本地预览"><a href="#本地预览" class="headerlink" title="本地预览"></a>本地预览</h2><p>写完后运行：</p>
+<figure class="highlight bat"><table><tr><td class="code"><pre><span class="line">npx hexo server</span><br></pre></td></tr></table></figure>
 
-<p>More info: <a href="https://hexo.io/docs/one-command-deployment.html">Deployment</a></p>
+<p>在浏览器打开 <a href="http://localhost:4000/">http://localhost:4000/</a>，检查排版、链接、图片和分类目录。预览结束后，回到 CMD 按 <code>Ctrl+C</code> 停止服务器。</p>
+<h2 id="发布到-GitHub-Pages"><a href="#发布到-GitHub-Pages" class="headerlink" title="发布到 GitHub Pages"></a>发布到 GitHub Pages</h2><p>依次运行：</p>
+<figure class="highlight bat"><table><tr><td class="code"><pre><span class="line">npx hexo clean</span><br><span class="line">npx hexo generate</span><br><span class="line">npx hexo deploy</span><br></pre></td></tr></table></figure>
+
+<ul>
+<li><code>clean</code>：清理上次生成的缓存和网页文件。</li>
+<li><code>generate</code>：根据文章和主题重新生成网站。</li>
+<li><code>deploy</code>：把生成的网站推送到 GitHub Pages 仓库。</li>
+</ul>
+<p>看到 <code>Deploy done: git</code> 后，打开 <a href="https://siri2233.github.io/">https://siri2233.github.io/</a> 查看。</p>
+<h2 id="修改已经发布的文章"><a href="#修改已经发布的文章" class="headerlink" title="修改已经发布的文章"></a>修改已经发布的文章</h2><p>找到 <code>D:\blog\myblog\source\_posts</code> 中对应的原始 <code>.md</code> 文件，修改并保存。然后再次运行第 3 步预览、第 4 步发布。<strong>不要直接修改 <code>public</code> 目录</strong>：它是 Hexo 自动生成的，下次构建会被覆盖。</p>
 ]]></content>
   </entry>
 </search>
