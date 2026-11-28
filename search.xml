@@ -19,33 +19,6 @@
 ]]></content>
   </entry>
   <entry>
-    <title>清蒸鲈鱼</title>
-    <url>/2026/11/29/qingzhengluyu/</url>
-    <content><![CDATA[<h2 id="食材"><a href="#食材" class="headerlink" title="食材"></a>食材</h2><ul>
-<li>鲈鱼：500 克</li>
-<li>盐：少许</li>
-<li>大葱：适量切丝</li>
-<li>生姜：适量切片</li>
-<li>料汁：生抽 45 克、蚝油 10 克、糖 2 克、水 20 克</li>
-<li>油：50 克</li>
-</ul>
-<h2 id="做法"><a href="#做法" class="headerlink" title="做法"></a>做法</h2><p><strong>1. 处理鲈鱼</strong></p>
-<p>用勺子刮净鱼身，剪去鱼鳍和鱼尾，剪开鱼肚内的薄膜，洗净血沫</p>
-<p>烧水快开的时候，将鱼正反两面各烫一下，再用勺子刮一遍鱼身，最后冲干净</p>
-<p><strong>2. 改刀 + 摆盘</strong></p>
-<p>从鱼腹将鱼剖开，在鱼的内外沿着背部各切两刀，塞上姜片，抹一点盐</p>
-<p>在盘子里垫三根筷子成为支架，让鱼趴在盘子中间，把姜片和葱丝铺在鱼身上</p>
-<p><strong>3. 蒸鱼</strong></p>
-<p>锅中水烧沸后放入鱼，大火蒸 6 分钟，关火焖 2 分钟</p>
-<p>抽出筷子，捡下葱姜，倒掉盘中的汤汁</p>
-<p><strong>4. 淋油</strong></p>
-<p>沿盘子边缘淋入料汁，将葱、姜和彩椒丝铺在鱼身上，烧热油到冒烟，淋在配料上即可食用</p>
-]]></content>
-      <categories>
-        <category>食谱</category>
-      </categories>
-  </entry>
-  <entry>
     <title>Publishing Guide</title>
     <url>/2026/11/29/publishing-guide/</url>
     <content><![CDATA[<h2 id="进入博客目录"><a href="#进入博客目录" class="headerlink" title="进入博客目录"></a>进入博客目录</h2><p>以下命令在 Windows <strong>命令提示符（CMD）</strong> 中运行：</p>
@@ -76,5 +49,32 @@
 <p>看到 <code>Deploy done: git</code> 后，打开 <a href="https://siri2233.github.io/">https://siri2233.github.io/</a> 查看。</p>
 <h2 id="修改已经发布的文章"><a href="#修改已经发布的文章" class="headerlink" title="修改已经发布的文章"></a>修改已经发布的文章</h2><p>找到 <code>D:\blog\myblog\source\_posts</code> 中对应的原始 <code>.md</code> 文件，修改并保存。然后再次运行第 3 步预览、第 4 步发布。<strong>不要直接修改 <code>public</code> 目录</strong>：它是 Hexo 自动生成的，下次构建会被覆盖。</p>
 ]]></content>
+  </entry>
+  <entry>
+    <title>清蒸鲈鱼</title>
+    <url>/2026/11/29/qingzhengluyu/</url>
+    <content><![CDATA[<h2 id="食材"><a href="#食材" class="headerlink" title="食材"></a>食材</h2><ul>
+<li>鲈鱼：500 克</li>
+<li>盐：少许</li>
+<li>大葱：适量切丝</li>
+<li>生姜：适量切片</li>
+<li>料汁：生抽 45 克、蚝油 10 克、糖 2 克、水 20 克</li>
+<li>油：50 克</li>
+</ul>
+<h2 id="做法"><a href="#做法" class="headerlink" title="做法"></a>做法</h2><p><strong>1. 处理鲈鱼</strong></p>
+<p>用勺子刮净鱼身，剪去鱼鳍和鱼尾，剪开鱼肚内的薄膜，洗净血沫</p>
+<p>烧水快开的时候，将鱼正反两面各烫一下，再用勺子刮一遍鱼身，最后冲干净</p>
+<p><strong>2. 改刀 + 摆盘</strong></p>
+<p>从鱼腹将鱼剖开，在鱼的内外沿着背部各切两刀，塞上姜片，抹一点盐</p>
+<p>在盘子里垫三根筷子成为支架，让鱼趴在盘子中间，把姜片和葱丝铺在鱼身上</p>
+<p><strong>3. 蒸鱼</strong></p>
+<p>锅中水烧沸后放入鱼，大火蒸 6 分钟，关火焖 2 分钟</p>
+<p>抽出筷子，捡下葱姜，倒掉盘中的汤汁</p>
+<p><strong>4. 淋油</strong></p>
+<p>沿盘子边缘淋入料汁，将葱、姜和彩椒丝铺在鱼身上，烧热油到冒烟，淋在配料上即可食用</p>
+]]></content>
+      <categories>
+        <category>生活</category>
+      </categories>
   </entry>
 </search>
