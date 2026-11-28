@@ -1381,7 +1381,7 @@ pre code {
     vertical-align: middle;
   }
   .links-of-author a::before {
-    background: #74d112;
+    background: #502a1b;
     display: inline-block;
     margin-right: 3px;
     transform: translateY(-2px);
@@ -3012,34 +3012,23 @@ header.header {
     padding: 10px 12px;
   }
 }
-.section-directory {
-  border-top: 1px solid #eee;
-  margin-top: 1.2em;
-  padding-top: 1em;
+.menu .section-menu-posts {
+  border-left: 1px solid var(--body-bg-color);
+  list-style: none;
+  margin: 0 16px 5px 31px;
+  padding: 0;
   text-align: left;
 }
-.section-directory-title {
-  font-weight: 600;
-  margin-bottom: 0.5em;
-}
-.section-directory-list {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-.section-directory-item {
-  line-height: 1.7;
-  margin: 0.35em 0;
-}
-.section-directory-item a {
+.menu .section-menu-posts .section-menu-post {
   display: block;
-  overflow-wrap: anywhere;
-}
-.section-directory-item.is-current a {
-  color: #fc6423;
-  font-weight: 600;
-}
-.section-directory-empty {
-  color: #999;
   margin: 0;
+}
+.menu .section-menu-posts .section-menu-post a {
+  border: 0;
+  display: block;
+  font-size: 0.85em;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+  padding: 5px 12px;
+  white-space: normal;
 }
